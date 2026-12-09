@@ -30,7 +30,8 @@ a{color:var(--gold)}
 .card .t{flex:1;min-width:0}
 .card h2{font-size:1.18rem;color:var(--gold)}
 .card p{font-size:.92rem;color:var(--soft);line-height:1.6}
-.card .arrow{color:var(--muted);font-size:1.3rem}
+.card .arrow{flex:0 0 auto;display:flex;align-items:center;color:var(--muted);transition:color .15s,transform .15s}
+.card:hover .arrow,.card:focus-visible .arrow{color:var(--gold);transform:translateX(-3px)}
 footer{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:.9rem;color:var(--muted)}
 footer .wa{display:inline-block;margin-top:10px;color:var(--muted);text-decoration:none;font-size:.88rem;border-bottom:1px dotted rgba(203,184,238,.5)}
 /* app page */
@@ -106,7 +107,7 @@ function buildHub() {
     .map((a) => `      <a class="card" href="${esc(a.slug)}/">
         <img src="${esc(abs(a.icon))}" alt="" width="64" height="64" loading="lazy">
         <span class="t"><h2>${esc(a.name)}</h2><p>${esc(a.short)}</p></span>
-        <span class="arrow" aria-hidden="true">←</span>
+        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></span>
       </a>`)
     .join('\n');
   const fbShare = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
