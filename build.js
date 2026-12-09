@@ -22,8 +22,8 @@ a{color:var(--gold)}
 .brand h1{font-size:2rem;letter-spacing:.3px;margin-top:6px}
 .brand .tag{color:var(--coral);font-weight:700;font-size:1.05rem}
 .intro{max-width:560px;margin:0 auto 26px;text-align:center;color:var(--soft);font-size:1.02rem}
-.grid{display:grid;gap:14px;grid-template-columns:1fr}
-@media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+.grid{display:grid;gap:14px;grid-template-columns:1fr;max-width:600px;margin:0 auto}
+@media(min-width:620px){.grid{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}}
 .card{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:14px;text-decoration:none;color:#fff;transition:background .15s,transform .15s,border-color .15s}
 .card:hover,.card:focus-visible{background:rgba(255,255,255,.12);border-color:rgba(255,198,26,.5);transform:translateY(-2px);outline:none}
 .card img{width:64px;height:64px;border-radius:16px;flex:0 0 auto;box-shadow:0 6px 18px rgba(0,0,0,.45);background:#1a1030}
@@ -84,7 +84,7 @@ const head = ({ title, desc, canonical, ogTitle, ogDesc, ogImage, favicon }) => 
 <style>${CSS}</style>`;
 
 const footer = () => `<footer>
-<div>© ${S.year} ${esc(S.name)} — كل الحقوق محفوظة.</div>
+<div><span dir="ltr">© ${S.year} ${esc(S.name)}</span> — كل الحقوق محفوظة.</div>
 <a class="wa" href="https://wa.me/201094645454" target="_blank" rel="noopener">يهمني رأيك</a>
 </footer>`;
 
