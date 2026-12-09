@@ -1,0 +1,36 @@
+{
+  "site": {
+    "name": "Mo Khalefa Ai",
+    "tagline": "تطبيقات وألعاب",
+    "base": "https://mo-khalefa.github.io/apps/",
+    "year": 2026,
+    "intro": "كل تطبيقات وألعاب Mo Khalefa Ai في مكان واحد. افتح صفحة أي تطبيق وشاركها مع صحابك بضغطة.",
+    "ogTitle": "Mo Khalefa Ai — تطبيقات وألعاب",
+    "ogDesc": "تطبيقات وألعاب من صنع Mo Khalefa Ai. افتح صفحة التطبيق وشاركها مع صحابك بضغطة.",
+    "ogImage": "og.png"
+  },
+  "apps": [
+    {
+      "slug": "truth-or-dare",
+      "name": "لعبة الصراحة",
+      "tagline": "جواب أو عقاب",
+      "short": "لعبة جماعية للصحاب والعيلة: جاوب بصراحة أو نفّذ العقاب.",
+      "desc": "لعبة الصراحة: جاوب بصراحة أو نفّذ العقاب. لعبة جماعية للصحاب والعيلة، أسئلة في 5 فئات وتحديات، من غير تكرار، وأول واحد يوصل للنقاط المطلوبة يفوز.",
+      "ogTitle": "لعبة الصراحة — جواب أو عقاب",
+      "ogDesc": "لعبة جماعية: جاوب بصراحة أو نفّذ العقاب. أسئلة في 5 فئات وتحديات، من غير تكرار، والنقاط بتحدد الفايز.",
+      "icon": "https://mo-khalefa.github.io/le3bet-alsaraha/icon.webp",
+      "favicon": "https://mo-khalefa.github.io/le3bet-alsaraha/favicon.png",
+      "ogImage": "og.png",
+      "shots": [
+        { "src": "https://mo-khalefa.github.io/le3bet-alsaraha/19-t1-setup.webp", "alt": "إضافة اللاعبين واختيار المستوى والهدف" },
+        { "src": "https://mo-khalefa.github.io/le3bet-alsaraha/22-t4-bold.webp", "alt": "سؤال مضحك ومحرج" },
+        { "src": "https://mo-khalefa.github.io/le3bet-alsaraha/26-t8-winner.webp", "alt": "الفايز وعقاب الباقيين" }
+      ],
+      "links": [
+        { "label": "تحميل من Uptodown", "url": "https://com-mokhalefa-truthdare.ar.uptodown.com/android", "primary": true },
+        { "label": "تحميل ملف APK (1.4.2)", "url": "https://github.com/Mo-khalefa/le3bet-alsaraha/releases/download/v1.4.2/truthdare-1.4.2.apk" },
+        { "label": "صفحة اللعبة الكاملة", "url": "https://mo-khalefa.github.io/le3bet-alsaraha/" }
+      ]
+    }
+  ]
+}
