@@ -22,14 +22,33 @@
       "favicon": "https://mo-khalefa.github.io/le3bet-alsaraha/favicon.png",
       "ogImage": "og.png",
       "shots": [
-        { "src": "https://mo-khalefa.github.io/le3bet-alsaraha/19-t1-setup.webp", "alt": "إضافة اللاعبين واختيار المستوى والهدف" },
-        { "src": "https://mo-khalefa.github.io/le3bet-alsaraha/22-t4-bold.webp", "alt": "سؤال مضحك ومحرج" },
-        { "src": "https://mo-khalefa.github.io/le3bet-alsaraha/26-t8-winner.webp", "alt": "الفايز وعقاب الباقيين" }
+        {
+          "src": "./shots/1-setup.webp",
+          "alt": "إضافة اللاعبين واختيار المستوى والهدف ووقت الإجابة"
+        },
+        {
+          "src": "./shots/2-question.webp",
+          "alt": "سؤال من فئة عام مع مؤقت الإجابة"
+        },
+        {
+          "src": "./shots/3-winner.webp",
+          "alt": "شاشة البطل الفائز وعقاب الباقيين"
+        }
       ],
       "links": [
-        { "label": "تحميل من Uptodown", "url": "https://com-mokhalefa-truthdare.ar.uptodown.com/android", "primary": true },
-        { "label": "تحميل ملف APK (1.4.2)", "url": "https://github.com/Mo-khalefa/le3bet-alsaraha/releases/download/v1.4.2/truthdare-1.4.2.apk" },
-        { "label": "صفحة اللعبة الكاملة", "url": "https://mo-khalefa.github.io/le3bet-alsaraha/" }
+        {
+          "label": "تحميل من Uptodown",
+          "url": "https://com-mokhalefa-truthdare.ar.uptodown.com/android",
+          "primary": true
+        },
+        {
+          "label": "تحميل ملف APK (1.4.2)",
+          "url": "https://github.com/Mo-khalefa/le3bet-alsaraha/releases/download/v1.4.2/truthdare-1.4.2.apk"
+        },
+        {
+          "label": "صفحة اللعبة الكاملة",
+          "url": "https://mo-khalefa.github.io/le3bet-alsaraha/"
+        }
       ]
     }
   ]

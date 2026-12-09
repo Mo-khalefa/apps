@@ -154,10 +154,11 @@ ${copyScript}
 // ---------- app page ----------
 function buildApp(a) {
   const url = base + a.slug + '/';
+  const appAbs = (p) => (/^https?:/i.test(p) ? p : url + String(p).replace(/^\.\//, ''));
   const fbShare = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
   const waShare = 'https://wa.me/?text=' + encodeURIComponent(`${a.name}: ${a.tagline}\n${a.ogDesc}\n${url}`);
   const shots = (a.shots || [])
-    .map((s) => `    <img src="${esc(abs(s.src))}" alt="${esc(s.alt)}" width="468" height="1013" loading="lazy">`)
+    .map((s) => `    <img src="${esc(appAbs(s.src))}" alt="${esc(s.alt)}" width="468" height="1013" loading="lazy">`)
     .join('\n');
   const links = (a.links || [])
     .map((l) => `      <a class="btn ${l.primary ? 'fb' : 'ghost'}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`)
@@ -172,14 +173,14 @@ ${head({
     canonical: url,
     ogTitle: a.ogTitle,
     ogDesc: a.ogDesc,
-    ogImage: a.ogImage,
-    favicon: a.favicon || 'favicon.png',
+    ogImage: appAbs(a.ogImage),
+    favicon: appAbs(a.favicon || 'favicon.png'),
   })}
 </head>
 <body>
 <div class="wrap">
   <div class="hero">
-    <img class="icon" src="${esc(abs(a.icon))}" alt="${esc(a.name)}" width="132" height="132">
+    <img class="icon" src="${esc(appAbs(a.icon))}" alt="${esc(a.name)}" width="132" height="132">
     <h1>${esc(a.name)}</h1>
     <div class="tag">${esc(a.tagline)}</div>
     <p class="desc">${esc(a.desc)}</p>
