@@ -154,7 +154,7 @@ ${copyScript}
 function buildApp(a) {
   const url = base + a.slug + '/';
   const fbShare = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
-  const waShare = 'https://wa.me/?text=' + encodeURIComponent(`${a.name} — ${a.tagline}\n${a.ogDesc}\n${url}`);
+  const waShare = 'https://wa.me/?text=' + encodeURIComponent(`${a.name}: ${a.tagline}\n${a.ogDesc}\n${url}`);
   const shots = (a.shots || [])
     .map((s) => `    <img src="${esc(abs(s.src))}" alt="${esc(s.alt)}" width="468" height="1013" loading="lazy">`)
     .join('\n');
